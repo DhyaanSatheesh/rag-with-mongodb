@@ -38,7 +38,7 @@ flowchart TB
 ## Repository Contents
 
 ### Technical Whitepaper
-* **[`docs/WHITEPAPER.md`](./docs/WHITEPAPER.md)** — Publication-ready technical whitepaper covering RAG fundamentals, chunking trade-offs, Atlas Vector Search indexing, diagnostics, and 2026 Python ecosystem updates (`langchain-mongodb`, `langchain-voyageai`, hybrid search, and reranking).
+* **[`docs/WHITEPAPER.md`](./docs/whitepaper.md)** — Publication-ready technical whitepaper covering RAG fundamentals, chunking trade-offs, Atlas Vector Search indexing, diagnostics, and 2026 Python ecosystem updates (`langchain-mongodb`, `langchain-voyageai`, hybrid search, and reranking).
 
 ### Unit-by-Unit Course Notes
 | Unit | Topic | Highlights |
